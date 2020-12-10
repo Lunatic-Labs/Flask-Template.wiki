@@ -1,4 +1,4 @@
-# )riginal Intention
+# Original Intention
 In this day and age, it is very common for software developers and engineers to have a portfolio. These portfolios showcase past projects and features that they have worked on to employers and others to boost a resume. 
 
 # What this project evolved into
